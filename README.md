@@ -40,11 +40,16 @@ Només **Python 3.9 o superior**. No cal instal·lar cap paquet.
 
 1. Descarrega el projecte: botó verd **Code → Download ZIP** a GitHub, i descomprimeix-lo.
 2. Fes una còpia de `config.ini.example` i anomena-la `config.ini`.
-3. Obri `config.ini` amb un editor de text i posa-hi els carnets, un per línia:
+3. Obri `config.ini` amb un editor de text i posa-hi els carnets. **Cada línia és un carnet
+   diferent**: a l'esquerra, el número de carnet; a la dreta del `=`, la seua contrasenya.
+   Pots posar-ne tants com vulgues, per exemple un per a cada membre de la família:
    ```ini
    [xlpv_users]
-   100000000 = la_teua_contrasenya
+   100000000 = contrasenya_del_primer_carnet
+   100000001 = contrasenya_del_segon_carnet
+   100000002 = contrasenya_del_tercer_carnet
    ```
+   El programa els revisa tots i l'informe mostra els préstecs de cada carnet per separat.
 4. Obri el Terminal (o el *Símbol del sistema* a Windows) dins de la carpeta i executa:
    ```bash
    python3 xlpv.py
