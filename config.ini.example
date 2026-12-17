@@ -1,0 +1,8 @@
+# Copia aquest fitxer com a config.ini i posa-hi els teus carnets.
+# config.ini NO es puja mai a GitHub (està al .gitignore).
+
+[xlpv_users]
+# número_de_carnet = contrasenya
+# Pots posar-ne tants com vulgues (p. ex. un per a cada membre de la família).
+100000000 = contrasenya1
+100000001 = contrasenya2

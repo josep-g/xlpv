@@ -1,0 +1,17 @@
+# Credencials: no es pugen mai
+config.ini
+
+# Informes i depuració (contenen dades personals)
+xlpv_report.html
+*.html
+!templates/*.html
+debug_dumps/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Mac
+.DS_Store

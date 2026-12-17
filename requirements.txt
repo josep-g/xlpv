@@ -1,0 +1,3 @@
+# No calen paquets externs: només Python 3.9 o superior.
+# Només a Windows, si dona un error de zona horària:
+tzdata
