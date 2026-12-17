@@ -4,12 +4,29 @@ Xicotet programa per a qui té carnet de la **Xarxa de Lectura Pública Valencia
 ([xlpv.gva.es](https://xlpv.gva.es)). Per a un o més carnets:
 
 - consulta tots els préstecs i quan vencen;
-- **renova automàticament** els que vencen en 2 dies o menys, si la biblioteca ho permet;
+- **renova automàticament** els que vencen en 2 dies o menys, si la biblioteca ho permet (vegeu [Renovació automàtica](#renovació-automàtica));
 - avisa si algun carnet està suspés;
 - genera un informe, `xlpv_report.html`, que s'obri amb qualsevol navegador.
 
 Colors de l'informe: **verd** renovat ara · **groc** renovable · **gris** no renovable ·
 **roig** venç en 2 dies o menys.
+
+## Renovació automàtica
+
+Cada vegada que s'executa, el programa:
+
+1. Mira tots els préstecs de cada carnet.
+2. Si un **venç en 2 dies o menys** i la web de la XLPV mostra el botó *Renovar*, el prem automàticament.
+3. Torna a carregar la llista i comprova que la data de venciment ha canviat. A l'informe,
+   els préstecs renovats ixen en **verd**.
+
+Limitacions:
+
+- **Només renova quan s'executa.** Si l'obris a mà de tant en tant, se't pot passar la finestra
+  dels 2 dies. Per això és recomanable que s'execute sol cada dia (vegeu més avall).
+- **Si la biblioteca no permet renovar** (s'ha arribat al màxim de renovacions, algú ha reservat
+  el llibre o el carnet està suspés), no ho pot fer. A l'informe ix en **gris** o en **roig**
+  perquè ho veges i el tornes a temps.
 
 ## Què cal
 
